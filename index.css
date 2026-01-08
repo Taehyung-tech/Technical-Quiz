@@ -1,0 +1,10 @@
+body {
+  font-family: Arial, sans-serif;
+}
+input {
+  width: 200px;
+  padding: 5px;
+}
+button {
+  padding: 5px 10px;
+}

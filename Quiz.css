@@ -1,0 +1,154 @@
+* {
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+.quiz-bg {
+  min-height: 100vh;
+  background: linear-gradient(120deg, #dfe9f3, #ffffff);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.quiz-wrapper {
+  width: 95%;
+  height: 90vh;
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+  display: flex;
+  overflow: hidden;
+}
+
+/* LEFT */
+.quiz-left {
+  width: 70%;
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+}
+
+.quiz-top {
+  display: flex;
+  justify-content: space-between;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.timer {
+  color: #e53935;
+}
+
+.question-card {
+  background: #f9fbff;
+  padding: 30px;
+  border-radius: 14px;
+  box-shadow: inset 0 0 0 1px #e3eaf5;
+}
+
+.options {
+  margin-top: 20px;
+}
+
+.option-card {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px;
+  margin-bottom: 12px;
+  border-radius: 10px;
+  background: #ffffff;
+  border: 1px solid #e0e6f0;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.option-card:hover {
+  border-color: #4f7cff;
+  background: #f0f5ff;
+}
+
+.option-card input {
+  accent-color: #4f7cff;
+}
+
+.nav-buttons {
+  margin-top: auto;
+  display: flex;
+  justify-content: space-between;
+}
+
+.nav-buttons button {
+  padding: 12px 24px;
+  border: none;
+  border-radius: 10px;
+  background: #4f7cff;
+  color: white;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.nav-buttons button:disabled {
+  background: #b0c2ff;
+  cursor: not-allowed;
+}
+
+/* RIGHT */
+.quiz-right {
+  width: 30%;
+  background: #f3f6fb;
+  padding: 25px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.quiz-right h3 {
+  margin-bottom: 20px;
+}
+
+.palette {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+}
+
+.palette-btn {
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  border: none;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+/* Default blue */
+.palette-btn.default {
+  background: #4f7cff;
+  color: white;
+}
+
+/* Answered green */
+.palette-btn.answered {
+  background: #43a047;
+  color: white;
+}
+
+/* Active highlight */
+.palette-btn.active {
+  outline: 3px solid #1a237e;
+}
+
+.submit-btn {
+  margin-top: auto;
+  width: 100%;
+  padding: 14px;
+  background: linear-gradient(135deg, #43a047, #2e7d32);
+  border: none;
+  border-radius: 12px;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
